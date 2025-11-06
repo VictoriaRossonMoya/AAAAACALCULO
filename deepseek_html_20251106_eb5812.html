@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+</head>
+<body>
+
+<h1>📚 RESUMEN - CÁLCULO MULTIVARIABLE</h1>
+
+<h2>1. DIFERENCIABILIDAD</h2>
+
+<p><strong>Continuidad:</strong></p>
+<p>\[
+\lim_{(x,y)\to(x_0,y_0)} f(x,y) = f(x_0,y_0)
+\]</p>
+
+<p><strong>Derivadas parciales:</strong></p>
+<p>\[
+f_x(x_0,y_0) = \lim_{h\to 0} \frac{f(x_0+h,y_0) - f(x_0,y_0)}{h}
+\]</p>
+
+<p><strong>Diferenciabilidad:</strong></p>
+<p>\[
+\lim_{(x,y)\to(x_0,y_0)} \frac{f(x,y) - f(x_0,y_0) - f_x\Delta x - f_y\Delta y}{\sqrt{(\Delta x)^2 + (\Delta y)^2}} = 0
+\]</p>
+
+<h2>2. DERIVADAS DIRECCIONALES</h2>
+
+<p><strong>Definición:</strong></p>
+<p>\[
+D_{\hat{u}}f(P) = \lim_{t\to 0} \frac{f(P + t\hat{u}) - f(P)}{t}
+\]</p>
+
+<p><strong>Gradiente:</strong></p>
+<p>\[
+\nabla f = \left(\frac{\partial f}{\partial x}, \frac{\partial f}{\partial y}\right)
+\]</p>
+
+<p><strong>Relación con gradiente:</strong></p>
+<p>\[
+D_{\hat{u}}f(P) = \nabla f(P) \cdot \hat{u}
+\]</p>
+
+<h2>3. PLANO TANGENTE</h2>
+
+<p><strong>Para superficie \(z = f(x,y)\):</strong></p>
+<p>\[
+z - z_0 = f_x(x_0,y_0)(x - x_0) + f_y(x_0,y_0)(y - y_0)
+\]</p>
+
+<p><strong>Vector normal:</strong> \((f_x, f_y, -1)\)</p>
+
+<h2>4. MULTIPLICADORES DE LAGRANGE</h2>
+
+<p><strong>Sistema:</strong></p>
+<p>\[
+\nabla f = \lambda \nabla g
+\]</p>
+<p>\[
+g(x,y) = 0
+\]</p>
+
+<h2>5. PUNTOS CRÍTICOS</h2>
+
+<p><strong>Matriz Hessiana:</strong></p>
+<p>\[
+H = \begin{pmatrix}
+f_{xx} & f_{xy} \\
+f_{yx} & f_{yy}
+\end{pmatrix}
+\]</p>
+
+<p><strong>Criterio:</strong></p>
+<ul>
+    <li>\(H > 0\) y \(f_{xx} > 0\): <strong>MÍNIMO</strong></li>
+    <li>\(H > 0\) y \(f_{xx} < 0\): <strong>MÁXIMO</strong></li>
+    <li>\(H < 0\): <strong>PUNTO SILLA</strong></li>
+</ul>
+
+</body>
+</html>
